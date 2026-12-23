@@ -1,0 +1,716 @@
+[
+  {
+    "book": "1 Samuel",
+    "bookId": "1-sam",
+    "ch": 24,
+    "v": 23,
+    "t_hu": "És Dávid megesküvék Saulnak. És Saul elméne haza, Dávid pedig és az ő emberei felmenének az ő erősségökbe."
+  },
+  {
+    "book": "Êxodo",
+    "bookId": "2-moz",
+    "ch": 35,
+    "v": 36,
+    "t_hu": "Azért Bésaléel és Aholiáb, és mindazok a bölcs férfiak, kiknek az Úr bölcseséget és értelmet adott, hogy meg tudják csinálni a szent hajlék szolgálatához való minden eszközöket: csinálják meg egészen úgy, a mint az Úr parancsolta."
+  },
+  {
+    "book": "Números",
+    "bookId": "4-moz",
+    "ch": 13,
+    "v": 34,
+    "t_hu": "És láttunk ott óriásokat is, az óriások közül való Anáknak fiait, és olyanok valánk a magunk szemében, mint a sáskák, és az ő szemeikben is olyanok valánk."
+  },
+  {
+    "book": "Daniel",
+    "bookId": "dan",
+    "ch": 3,
+    "v": 31,
+    "t_hu": "Nabukodonozor király minden népnek, nemzetnek és nyelveknek, a kik az egész földön lakoznak, mondá: Békességetek bőséges legyen!"
+  },
+  {
+    "book": "Daniel",
+    "bookId": "dan",
+    "ch": 3,
+    "v": 32,
+    "t_hu": "A jeleket és csudákat, a melyeket cselekedett velem a felséges Isten, illendő dolognak tartom megjelenteni."
+  },
+  {
+    "book": "Daniel",
+    "bookId": "dan",
+    "ch": 3,
+    "v": 33,
+    "t_hu": "Mely nagyok az ő jelei és mely hatalmasak az ő csudái! az ő országa örökkévaló ország és az ő uralkodása nemzedékről nemzedékre száll."
+  },
+  {
+    "book": "Cantares",
+    "bookId": "en",
+    "ch": 5,
+    "v": 17,
+    "t_hu": "Hová ment a te szerelmesed, oh asszonyoknak szépe? hová fordult a te szerelmesed, hogy keressük őt veled együtt?"
+  },
+  {
+    "book": "Cantares",
+    "bookId": "en",
+    "ch": 5,
+    "v": 18,
+    "t_hu": "Az én szerelmesem, elment az ő kertébe, a drága füveknek táblái közé, hogy lakozzék a kertekben, és liliomokat szedjen."
+  },
+  {
+    "book": "Cantares",
+    "bookId": "en",
+    "ch": 5,
+    "v": 19,
+    "t_hu": "Én az én szerelmesemé vagyok, és az én szerelmesem enyim, a ki a liliomok közt legeltet."
+  },
+  {
+    "book": "Isaías",
+    "bookId": "esa",
+    "ch": 3,
+    "v": 27,
+    "t_hu": "És sírnak és gyászolnak kapui, és ő elpusztíttatván, a földön ül;"
+  },
+  {
+    "book": "Isaías",
+    "bookId": "esa",
+    "ch": 3,
+    "v": 28,
+    "t_hu": "És megragad hét asszony egy férfit ama napon, mondván: A magunk kenyerét eszszük és a mi ruhánkba öltözködünk, csak hadd neveztessünk a te nevedről, és vedd le rólunk gyalázatunkat!"
+  },
+  {
+    "book": "Oseias",
+    "bookId": "hos",
+    "ch": 1,
+    "v": 12,
+    "t_hu": "Mondjátok atyátokfiainak: Ammi! és a ti húgaitoknak: Rukhámáh!"
+  },
+  {
+    "book": "Oseias",
+    "bookId": "hos",
+    "ch": 14,
+    "v": 10,
+    "t_hu": "Kicsoda a bölcs, hogy értse ezeket? Kicsoda az értelmes, hogy eszébe vegye ezeket?! Bizony igazak az Úrnak útai, és az igazak járnak azokon, az istentelenek pedig elesnek + rajtok."
+  },
+  {
+    "book": "João",
+    "bookId": "jan",
+    "ch": 1,
+    "v": 52,
+    "t_hu": "És monda néki: Bizony, bizony mondom néktek: Mostantól fogva meglátjátok a megnyilt eget, és az Isten angyalait, a mint felszállnak és leszállnak az ember Fiára."
+  },
+  {
+    "book": "Apocalipse",
+    "bookId": "jel",
+    "ch": 12,
+    "v": 18,
+    "t_hu": "És álla a tengernek fövenyére."
+  },
+  {
+    "book": "Jó",
+    "bookId": "job",
+    "ch": 16,
+    "v": 23,
+    "t_hu": "Lelkem meghanyatlott, napjaim elfogynak, vár rám a sír."
+  },
+  {
+    "book": "Jó",
+    "bookId": "job",
+    "ch": 36,
+    "v": 34,
+    "t_hu": "Ezért remeg az én szívem, és csaknem kiszökik helyéből."
+  },
+  {
+    "book": "Jó",
+    "bookId": "job",
+    "ch": 39,
+    "v": 31,
+    "t_hu": "A kősziklán lakik és tanyázik, a sziklák párkányain és bércztetőkön."
+  },
+  {
+    "book": "Jó",
+    "bookId": "job",
+    "ch": 39,
+    "v": 32,
+    "t_hu": "Onnét kémlel enni való után, messzire ellátnak szemei."
+  },
+  {
+    "book": "Jó",
+    "bookId": "job",
+    "ch": 39,
+    "v": 33,
+    "t_hu": "Fiai vért szívnak, és a hol dög van, mindjárt ott terem."
+  },
+  {
+    "book": "Jó",
+    "bookId": "job",
+    "ch": 39,
+    "v": 34,
+    "t_hu": "Szóla továbbá az Úr Jóbnak, és monda:"
+  },
+  {
+    "book": "Jó",
+    "bookId": "job",
+    "ch": 39,
+    "v": 35,
+    "t_hu": "A ki pert kezd a Mindenhatóval, czáfolja meg, és a ki az Istennel feddődik, feleljen néki!"
+  },
+  {
+    "book": "Jó",
+    "bookId": "job",
+    "ch": 39,
+    "v": 36,
+    "t_hu": "És szóla Jób az Úrnak, és monda:"
+  },
+  {
+    "book": "Jó",
+    "bookId": "job",
+    "ch": 39,
+    "v": 37,
+    "t_hu": "Ímé, én parányi vagyok, mit feleljek néked? Kezemet a szájamra teszem."
+  },
+  {
+    "book": "Jó",
+    "bookId": "job",
+    "ch": 39,
+    "v": 38,
+    "t_hu": "Egyszer szóltam, de már nem szólok, avagy kétszer, de nem teszem többé!"
+  },
+  {
+    "book": "Jonas",
+    "bookId": "jon",
+    "ch": 2,
+    "v": 11,
+    "t_hu": "És szóla az Úr a halnak, és kiveté Jónást a szárazra."
+  },
+  {
+    "book": "Lucas",
+    "bookId": "luk",
+    "ch": 23,
+    "v": 57,
+    "t_hu": "És szombaton nyugovának a parancsolat szerint."
+  },
+  {
+    "book": "Provérbios",
+    "bookId": "peld",
+    "ch": 11,
+    "v": 32,
+    "t_hu": "A ki szereti a dorgálást, szereti a tudományt; a ki pedig gyűlöli a fenyítéket, oktalan az."
+  },
+  {
+    "book": "Eclesiastes",
+    "bookId": "pred",
+    "ch": 2,
+    "v": 27,
+    "t_hu": "Mert az embernek, a ki jó az ő szemei előtt adott Isten bölcseséget és tudományt és örömöt; a bűnösnek pedig adott foglalatosságot az egybegyűjtésre és az egybehordásra, hogy adja annak, a ki jó az Isten előtt. Ez is hiábavalóság és az elmének gyötrelme!"
+  },
+  {
+    "book": "Eclesiastes",
+    "bookId": "pred",
+    "ch": 9,
+    "v": 19,
+    "t_hu": "A bölcseknek nyugodt beszédét inkább meghallgatják, mint a bolondok közt uralkodónak kiáltását."
+  },
+  {
+    "book": "Eclesiastes",
+    "bookId": "pred",
+    "ch": 9,
+    "v": 20,
+    "t_hu": "Jobb a bölcsesség a hadakozó szerszámoknál; és egy bűnös sok jót veszt el."
+  },
+  {
+    "book": "Eclesiastes",
+    "bookId": "pred",
+    "ch": 9,
+    "v": 21,
+    "t_hu": "A megholt legyek a patikáriusnak kenetit megbüdösítik, megerjesztik; azonképen hathatósabb a bölcseségnél, tisztességnél egy kicsiny balgatagság."
+  },
+  {
+    "book": "Eclesiastes",
+    "bookId": "pred",
+    "ch": 9,
+    "v": 22,
+    "t_hu": "A bölcs embernek szíve az ő jobbkezénél van; a bolondnak pedig szíve balkezénél."
+  },
+  {
+    "book": "Eclesiastes",
+    "bookId": "pred",
+    "ch": 9,
+    "v": 23,
+    "t_hu": "A bolond, mikor az úton jár is, az ő elméje hiányos, és mindennek hirdeti, hogy ő bolond."
+  },
+  {
+    "book": "Eclesiastes",
+    "bookId": "pred",
+    "ch": 12,
+    "v": 15,
+    "t_hu": "A dolognak summája, mindezeket hallván, ez: az Istent féljed, és az ő parancsolatit megtartsad; mert ez az embernek fődolga!"
+  },
+  {
+    "book": "Eclesiastes",
+    "bookId": "pred",
+    "ch": 12,
+    "v": 16,
+    "t_hu": "Mert minden cselekedetet az Isten ítéletre előhoz, minden titkos dologgal, akár jó, akár gonosz legyen az."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 3,
+    "v": 9,
+    "t_hu": "Az Úré a szabadítás; legyen a te népeden a te áldásod. Szela."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 4,
+    "v": 9,
+    "t_hu": "Békességben fekszem le és legott elaluszom; mert te, Uram, egyedül adsz nékem bátorságos lakozást."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 5,
+    "v": 13,
+    "t_hu": "Mert te, Uram, megáldod az igazat, körülveszed a te jóvoltoddal, mint egy paizszsal."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 6,
+    "v": 11,
+    "t_hu": "Megszégyenül majd és igen megháborodik minden ellenségem; meghátrálnak és megszégyenülnek hirtelen."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 7,
+    "v": 18,
+    "t_hu": "Dicsérem az Urat az ő igazsága szerint, és éneklek a felséges Úr nevének."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 8,
+    "v": 10,
+    "t_hu": "Mi Urunk Istenünk, mily felséges a te neved az egész földön!"
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 9,
+    "v": 21,
+    "t_hu": "Rettentsd meg, Uram, őket; tudják meg a pogányok, hogy halandók ők! Szela."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 12,
+    "v": 9,
+    "t_hu": "Köröskörül járnak a gonoszok, mihelyt az alávalóság felmagasztaltatik az emberek fiai közt."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 18,
+    "v": 51,
+    "t_hu": "Nagy segítséget ád az ő királyának és irgalmasságot cselekszik az ő felkentjével, Dáviddal és az ő magvával mindörökké."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 19,
+    "v": 15,
+    "t_hu": "Legyenek kedvedre valók szájam mondásai, és az én szívem gondolatai előtted, legyenek, oh Uram, kősziklám és megváltóm."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 20,
+    "v": 10,
+    "t_hu": "Uram, segítsd meg a királyt! Hallgasson meg minket, mikor kiáltunk hozzá."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 21,
+    "v": 14,
+    "t_hu": "Emelkedjél fel Uram, a te erőddel, hadd énekeljünk, hadd zengedezzük hatalmadat!"
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 22,
+    "v": 32,
+    "t_hu": "Eljőnek s hirdetik az ő igazságát az ő utánok való népnek, + hogy ezt cselekedte!"
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 30,
+    "v": 13,
+    "t_hu": "Hogy zengjen néked és el ne hallgasson felőled a dicséret: Uram, én Istenem, örökké dicsőítlek téged."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 31,
+    "v": 25,
+    "t_hu": "Legyetek erősek és bátorodjék a ti szívetek mindnyájan, a kik várjátok az Urat!"
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 34,
+    "v": 23,
+    "t_hu": "Az Úr kimenti az ő szolgái lelkét, és senki meg nem lakol, a ki ő benne bízik."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 36,
+    "v": 13,
+    "t_hu": "Hullnak már a gonosztevők; eltaszíttatnak és nem állhatnak fel!"
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 38,
+    "v": 23,
+    "t_hu": "Siess segítségemre, oh Uram, én szabadítóm!"
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 39,
+    "v": 14,
+    "t_hu": "Ne nézz reám, hadd enyhüljek meg, mielőtt elmegyek és nem leszek többé!"
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 40,
+    "v": 18,
+    "t_hu": "Rólam is, noha én szegény és nyomorult vagyok, az én Uram visel gondot. Te vagy segítségem, szabadítóm, oh Istenem, ne késsél!"
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 41,
+    "v": 14,
+    "t_hu": "Áldott az Úr, Izráelnek Istene öröktől fogva mindörökké. Ámen, ámen!"
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 42,
+    "v": 12,
+    "t_hu": "Miért csüggedsz el lelkem, és miért nyughatatlankodol bennem? Bízzál Istenben, mert még hálát adok én néki, az én szabadítómnak és Istenemnek."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 44,
+    "v": 27,
+    "t_hu": "Kelj fel a mi segítségünkre, ments meg minket a te kegyelmedért!"
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 45,
+    "v": 18,
+    "t_hu": "Hadd hirdessem a te nevedet nemzedékről nemzedékre; örökkön örökké dicsérnek majd téged a népek!"
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 46,
+    "v": 12,
+    "t_hu": "A Seregek Ura velünk van, Jákób Istene a mi várunk! Szela."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 47,
+    "v": 10,
+    "t_hu": "Népek fejedelmei gyülekeztek össze, mint Ábrahám Istenének népe, mert Istené a földnek pajzsai; magasságos ő igen!"
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 48,
+    "v": 15,
+    "t_hu": "Bizony ez az Isten a mi Istenünk mindörökké, ő vezet minket mindhalálig!"
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 49,
+    "v": 21,
+    "t_hu": "Az ember, még ha tisztességben van is, de nincs okossága: hasonlít a barmokhoz, a melyeket levágnak."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 51,
+    "v": 20,
+    "t_hu": "Tégy jól a te kegyelmedből a Sionnal; és építsd meg Jeruzsálem kőfalait."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 51,
+    "v": 21,
+    "t_hu": "Akkor kedvesek lesznek előtted az igazságnak áldozatai; az égő és egész áldozat: akkor a te oltárodon áldoznak néked tulkokkal."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 52,
+    "v": 10,
+    "t_hu": "Én pedig mint zöldelő olajfa Isten házában, bízom Isten kegyelmében mind örökkön örökké."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 52,
+    "v": 11,
+    "t_hu": "Áldlak téged örökké, hogy így cselekedtél; nevedben remélek, mert jóságos vagy, a te híveid előtt."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 53,
+    "v": 7,
+    "t_hu": "Oh, vajha eljönne Sionból Izráelnek a szabadítás! Mikor az Úr visszahozza az ő népének foglyait, örül majd Jákób és vigad Izráel!"
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 54,
+    "v": 8,
+    "t_hu": "Kész szívvel áldozom néked: áldom a te nevedet, Uram, mert jó."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 54,
+    "v": 9,
+    "t_hu": "Mert minden nyomorúságból megszabadított engem, s megpihentette szemeimet ellenségeimen."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 55,
+    "v": 24,
+    "t_hu": "Te, Isten, a veszedelem vermébe taszítod őket; a vérszopó és álnok emberek életüknek felét sem élik meg; én pedig te benned bízom."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 56,
+    "v": 14,
+    "t_hu": "Mert megszabadítottad lelkemet a haláltól, bizony az én lábaimat az eleséstől; hogy járjak Isten előtt az életnek világosságában."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 57,
+    "v": 12,
+    "t_hu": "Magasztaltassál fel az egek felett, oh Isten! Mind az egész földön legyen a te dicsőséged!"
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 58,
+    "v": 12,
+    "t_hu": "És azt mondja az ember: Bizonyára van jutalma az igaznak; bizony van ítélő Isten e földön!"
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 59,
+    "v": 18,
+    "t_hu": "Én erősségem! Te néked éneklek, mert Isten az én váram: ő az én kegyelmes Istenem!"
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 60,
+    "v": 13,
+    "t_hu": "Segíts ki minket a nyomorúságból, mert emberi segítség hiábavaló."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 60,
+    "v": 14,
+    "t_hu": "Istennel győzedelmet nyerünk, s ő tapodja el ellenségeinket."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 61,
+    "v": 9,
+    "t_hu": "Így éneklem majd a te nevedet szüntelen, hogy beteljesítsem az én fogadásaimat minden napon."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 62,
+    "v": 13,
+    "t_hu": "Tiéd Uram a kegyelem is. Bizony te fizetsz meg mindenkinek az ő cselekedete szerint!"
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 63,
+    "v": 12,
+    "t_hu": "A király pedig örvendezni fog Istenben; dicséri őt mindaz, a ki ő reá esküszik; mert bedugatik a hazugok szája."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 64,
+    "v": 11,
+    "t_hu": "Örvendeni fog az igaz Istenben, és hozzá menekül; és dicsekedni fognak minden egyenesszívűek."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 65,
+    "v": 14,
+    "t_hu": "A legelők megtelnek juhokkal, és a völgyeket gabona borítja; örvendeznek és énekelnek."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 67,
+    "v": 8,
+    "t_hu": "Megáld minket az Isten, és féli őt a földnek minden határa!"
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 68,
+    "v": 36,
+    "t_hu": "Rettenetes vagy, oh Isten, a te szent hajlékodból; az Izráelnek Istene ád erőt és hatalmat a népnek. Áldott legyen az Isten!"
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 69,
+    "v": 37,
+    "t_hu": "És az ő szolgáinak maradékai öröklik azt, és abban laknak majd, a kik szeretik az ő nevét."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 70,
+    "v": 6,
+    "t_hu": "Én pedig szegény és nyomorult vagyok: siess hozzám, oh Isten; segedelmem és szabadítóm vagy te Uram: ne késsél!"
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 75,
+    "v": 11,
+    "t_hu": "És a gonoszoknak szarvait mind letördelem; az igaznak szarvai pedig felmagasztaltatnak."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 76,
+    "v": 13,
+    "t_hu": "Mert a fejedelmek gőgjét megtöri, rettenetes a föld királyaihoz."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 77,
+    "v": 21,
+    "t_hu": "Vezetted mint nyájat, a te népedet, Mózesnek és Áronnak kezével."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 80,
+    "v": 20,
+    "t_hu": "Seregek Ura, Istene! állíts helyre minket; világoltasd a te orczádat, hogy megszabaduljunk!"
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 81,
+    "v": 17,
+    "t_hu": "És ő megelégítené őt java búzával, és sziklából folyó mézzel töltenélek be téged!"
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 83,
+    "v": 19,
+    "t_hu": "Hogy megtudják, hogy te, a kinek neve Jehova, egymagad vagy felséges Isten az egész földön."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 84,
+    "v": 13,
+    "t_hu": "Seregeknek Ura! Boldog ember az, a ki bízik benned."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 85,
+    "v": 14,
+    "t_hu": "Igazság jár előtte és követi őt az ő lépéseinek útján."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 88,
+    "v": 19,
+    "t_hu": "Elszakasztottál tőlem barátot és rokont; ismerőseim a - setétség."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 89,
+    "v": 53,
+    "t_hu": "Áldott legyen az Úr mindörökké! Ámen és Ámen."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 92,
+    "v": 16,
+    "t_hu": "Hogy hirdessék, hogy igazságos az Úr, az én kősziklám, és hogy nincsen hamisság benne!"
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 102,
+    "v": 29,
+    "t_hu": "A te szolgáidnak fiai megmaradnak, és az ő magvok erősen megáll előtted."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 108,
+    "v": 14,
+    "t_hu": "Istennel hatalmasan cselekszünk, és + ő megtapodja ellenségeinket."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 140,
+    "v": 14,
+    "t_hu": "Csak az igazak magasztalják a te nevedet, s orczád előtt lakoznak az igazságosak."
+  },
+  {
+    "book": "Salmos",
+    "bookId": "zsolt",
+    "ch": 142,
+    "v": 8,
+    "t_hu": "Vezesd ki lelkemet a börtönből, hogy magasztaljam a te nevedet! Az igazak vegyenek engem körül, mikor jól teszel majd velem."
+  }
+]

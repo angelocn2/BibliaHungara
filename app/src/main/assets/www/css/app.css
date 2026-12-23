@@ -1,0 +1,1003 @@
+/* ==========================================================================
+   Bíblia Húngara Traduzida (Károli Gáspár 1590)
+   Design System Editorial — Verde Floresta, Ouro Vizsoly & Papel Vergê
+   ========================================================================== */
+
+:root {
+  /* Paleta Editorial da Reforma Húngara & Vizsoly */
+  --color-primary: #182f23;               /* Verde floresta profundo / Tinta de imprensa */
+  --color-primary-dark: #0d1c14;          /* Tinta ferrogálica quase negra */
+  --color-primary-light: #2e573f;         /* Verde acadêmico */
+  --color-primary-container: #e6efe9;     /* Pergaminho com suave matiz floresta */
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #0b1a11;
+
+  /* Cores Secundárias e Acentos de Vizsoly */
+  --color-secondary: #8c5f2b;             /* Couro vegetal nobre de Vizsoly */
+  --color-secondary-container: #faebd7;   /* Dourado pálido */
+  --color-gold-accent: #b8860b;           /* Ouro envelhecido / Tipos de imprensa móveis */
+  --color-gold-subtle: #fbf5e8;
+  --color-accent-ruby: #8f231b;           /* Lacre rubro */
+
+  /* Superfícies de Papel Vergê & Pergaminho Histórico */
+  --color-surface: #faf7f0;               /* Papel vergê claro / Pergaminho */
+  --color-surface-container: #f1ebdE;
+  --color-surface-container-high: #e8e1d2;
+  --color-surface-container-low: #f8f4ec;
+  --color-surface-variant: #ded5c4;
+
+  /* Tipografia & Contrastes */
+  --color-on-surface: #181e1a;            /* Tinta preta-quente de imprensa */
+  --color-on-surface-variant: #525c55;    /* Tinta secundária / Notas */
+  --color-outline: #8c948e;
+  --color-outline-variant: #cfc6b5;
+
+  /* Tipografia Editorial */
+  --font-serif-display: 'EB Garamond', 'Garamond', Georgia, serif;
+  --font-serif-reading: 'Literata', Georgia, Cambria, serif;
+
+  /* Tamanhos Dinâmicos de Leitura */
+  --primary-scripture-size: 19px;
+  --primary-scripture-line: 31px;
+  --secondary-scripture-size: 15px;
+  --secondary-scripture-line: 24px;
+}
+
+/* Modo Escuro */
+body.theme-dark {
+  --color-surface: #121915;
+  --color-surface-container: #1a231e;
+  --color-surface-container-high: #222d27;
+  --color-surface-container-low: #151e18;
+  --color-surface-variant: #28352e;
+  --color-on-surface: #ede8df;
+  --color-on-surface-variant: #a4b0a7;
+  --color-outline: #5c6860;
+  --color-outline-variant: #39463e;
+  --color-primary-container: #1e3327;
+  --color-on-primary-container: #bfe0cc;
+  --color-secondary-container: #332414;
+}
+
+/* Reset e Configurações Globais */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  width: 100vw;
+  min-height: 100vh;
+  background-color: var(--color-surface);
+  color: var(--color-on-surface);
+  font-family: var(--font-serif-reading);
+  overscroll-behavior-y: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* Header Fixo Superior */
+header.app-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  background: linear-gradient(180deg, #13241b 0%, #0d1a13 100%);
+  color: #fcf9f4;
+  border-bottom: 2px solid var(--color-gold-accent);
+  box-shadow: 0 4px 16px rgba(10, 20, 14, 0.4);
+}
+
+.header-container {
+  height: 60px;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: inherit;
+  flex: 1;
+  min-width: 0;
+}
+
+.header-emblem {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  flex-shrink: 0;
+}
+
+.header-title-box {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.header-eyebrow {
+  font-family: var(--font-serif-display);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #f7d686;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.header-sub {
+  font-size: 10px;
+  color: #b5c7bc;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.header-btn {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  color: #fbf7ee;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.header-btn:active {
+  background: rgba(212, 175, 55, 0.3);
+  transform: scale(0.95);
+}
+
+.header-btn.pill-btn {
+  width: auto;
+  height: 32px;
+  padding: 0 10px;
+  border-radius: 16px;
+  gap: 5px;
+  background: rgba(212, 175, 55, 0.2);
+  border-color: rgba(212, 175, 55, 0.6);
+  color: #fbe69e;
+}
+
+/* Container Principal */
+main.app-main {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 72px 14px 84px 14px;
+  min-height: calc(100vh - 140px);
+}
+
+/* Barra de Navegação Inferior */
+nav.app-bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  background-color: var(--color-surface);
+  border-top: 1px solid var(--color-outline-variant);
+  box-shadow: 0 -3px 12px rgba(10, 20, 14, 0.08);
+}
+
+body.theme-dark nav.app-bottom-nav {
+  background-color: #121915;
+  border-color: #243229;
+}
+
+.bottom-nav-container {
+  height: 60px;
+  max-width: 860px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 0 4px;
+}
+
+.nav-tab {
+  flex: 1;
+  background: none;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  color: var(--color-on-surface-variant);
+  cursor: pointer;
+  padding: 4px 0;
+  transition: color 0.2s ease;
+}
+
+.nav-tab.active {
+  color: var(--color-primary-light);
+}
+
+body.theme-dark .nav-tab.active {
+  color: #f0cb68;
+}
+
+.tab-icon {
+  font-size: 22px;
+}
+
+.tab-label {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+/* ==========================================================================
+   TELA 1: ÍNDICE DE LIVROS (LIVROS)
+   ========================================================================== */
+.index-hero {
+  background: linear-gradient(135deg, var(--color-primary) 0%, #0f2217 100%);
+  color: #fbf7f0;
+  border-radius: 12px;
+  padding: 20px 18px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  box-shadow: 0 4px 14px rgba(10, 20, 14, 0.15);
+  position: relative;
+  overflow: hidden;
+}
+
+.index-hero::after {
+  content: '1590';
+  position: absolute;
+  right: -10px;
+  bottom: -20px;
+  font-family: var(--font-serif-display);
+  font-size: 88px;
+  font-weight: 800;
+  color: rgba(212, 175, 55, 0.09);
+  pointer-events: none;
+}
+
+.hero-tag {
+  font-family: var(--font-serif-display);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #f5d77f;
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+
+.hero-title {
+  font-family: var(--font-serif-display);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 6px;
+  color: #fff;
+}
+
+.hero-desc {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #c9dbd0;
+}
+
+.hero-stats {
+  display: flex;
+  gap: 16px;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-val {
+  font-family: var(--font-serif-display);
+  font-size: 18px;
+  font-weight: 700;
+  color: #fae19c;
+}
+
+.stat-lbl {
+  font-size: 10px;
+  color: #a6baa9;
+  text-transform: uppercase;
+}
+
+/* Filtros de Testamento */
+.testament-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+  overflow-x: auto;
+}
+
+.testament-btn {
+  background: var(--color-surface-container);
+  border: 1px solid var(--color-outline-variant);
+  color: var(--color-on-surface);
+  font-family: var(--font-serif-display);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s;
+}
+
+.testament-btn.active {
+  background: var(--color-primary);
+  color: #ffffff;
+  border-color: var(--color-primary);
+}
+
+/* Busca Rápida de Livro */
+.book-search-box {
+  position: relative;
+  margin-bottom: 16px;
+}
+
+.book-search-input {
+  width: 100%;
+  padding: 10px 14px 10px 38px;
+  border-radius: 10px;
+  border: 1px solid var(--color-outline-variant);
+  background: var(--color-surface-container);
+  color: var(--color-on-surface);
+  font-size: 14px;
+  outline: none;
+}
+
+.book-search-input:focus {
+  border-color: var(--color-primary);
+}
+
+.book-search-icon {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-on-surface-variant);
+  font-size: 18px;
+}
+
+/* Grade de Livros */
+.books-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 12px;
+}
+
+.book-card {
+  background: var(--color-surface-container-low);
+  border: 1px solid var(--color-outline-variant);
+  border-radius: 10px;
+  padding: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.book-card:hover, .book-card:active {
+  transform: translateY(-2px);
+  border-color: var(--color-primary-light);
+  box-shadow: 0 4px 12px rgba(10, 20, 14, 0.08);
+}
+
+.book-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 4px;
+}
+
+.book-name-pt {
+  font-family: var(--font-serif-display);
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--color-on-surface);
+}
+
+.book-abbrev {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--color-gold-accent);
+  background: rgba(184, 134, 11, 0.12);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.book-name-hu {
+  font-family: var(--font-serif-reading);
+  font-size: 13px;
+  font-style: italic;
+  color: var(--color-primary-light);
+  margin-bottom: 8px;
+}
+
+body.theme-dark .book-name-hu {
+  color: #79c595;
+}
+
+.book-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: var(--color-on-surface-variant);
+  border-top: 1px dashed var(--color-outline-variant);
+  padding-top: 8px;
+}
+
+/* ==========================================================================
+   TELA 2: LEITURA BÍBLICA (LEITURA)
+   ========================================================================== */
+.reader-toolbar {
+  position: sticky;
+  top: 60px;
+  z-index: 40;
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-outline-variant);
+  padding: 10px 0;
+  margin: -10px -14px 16px -14px;
+  padding-left: 14px;
+  padding-right: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-arrow-btn {
+  background: var(--color-surface-container);
+  border: 1px solid var(--color-outline-variant);
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--color-on-surface);
+}
+
+.nav-arrow-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.reader-chapter-pill {
+  background: var(--color-surface-container-high);
+  border: 1px solid var(--color-outline-variant);
+  padding: 6px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--color-on-surface);
+}
+
+.reader-book-title {
+  font-family: var(--font-serif-display);
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.reader-ch-num {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--color-primary-light);
+}
+
+/* Cabeçalho do Capítulo */
+.chapter-header {
+  text-align: center;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid var(--color-surface-variant);
+}
+
+.chapter-badge {
+  font-family: var(--font-serif-display);
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--color-gold-accent);
+  font-weight: 700;
+}
+
+.chapter-title-pt {
+  font-family: var(--font-serif-display);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--color-on-surface);
+  margin: 4px 0;
+}
+
+.chapter-title-hu {
+  font-family: var(--font-serif-reading);
+  font-size: 14px;
+  font-style: italic;
+  color: var(--color-on-surface-variant);
+}
+
+/* Versículos */
+.verses-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.verse-item {
+  position: relative;
+  padding: 14px;
+  border-radius: 10px;
+  background: var(--color-surface-container-low);
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.verse-item:hover {
+  background: var(--color-surface-container);
+  border-color: var(--color-outline-variant);
+}
+
+.verse-num-badge {
+  display: inline-block;
+  font-family: var(--font-serif-display);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-gold-accent);
+  margin-right: 8px;
+  vertical-align: top;
+  line-height: var(--primary-scripture-line);
+}
+
+/* O texto traduzido formal ACF em português é o texto bíblico principal */
+.verse-text-pt {
+  font-family: var(--font-serif-display);
+  font-size: var(--primary-scripture-size);
+  line-height: var(--primary-scripture-line);
+  color: var(--color-on-surface);
+  font-weight: 400;
+  letter-spacing: 0.1px;
+}
+
+/* Texto original húngaro sob o versículo */
+.verse-text-hu-sub {
+  margin-top: 10px;
+  padding: 8px 12px;
+  background: var(--color-surface-container);
+  border-left: 3px solid var(--color-primary-light);
+  border-radius: 4px;
+  font-family: var(--font-serif-reading);
+  font-size: var(--secondary-scripture-size);
+  line-height: var(--secondary-scripture-line);
+  color: var(--color-on-surface-variant);
+  font-style: italic;
+}
+
+.badge-hu-pill {
+  display: inline-block;
+  background: var(--color-primary-light);
+  color: #fff;
+  font-size: 9px;
+  font-weight: 700;
+  padding: 1px 4px;
+  border-radius: 3px;
+  margin-right: 4px;
+  font-style: normal;
+}
+
+/* Badge de Notas da Bíblia Húngara */
+.verse-notes-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 10px;
+  padding: 5px 12px;
+  border-radius: 14px;
+  background: var(--color-primary-container);
+  color: var(--color-on-primary-container);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid rgba(46, 87, 63, 0.25);
+  transition: all 0.2s ease;
+}
+
+.verse-notes-badge:active {
+  transform: scale(0.97);
+  background: var(--color-secondary-container);
+}
+
+/* ==========================================================================
+   MODAL / BOTTOM SHEET
+   ========================================================================== */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.65);
+  z-index: 100;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  backdrop-filter: blur(3px);
+}
+
+.modal-sheet {
+  background: var(--color-surface);
+  color: var(--color-on-surface);
+  width: 100%;
+  max-width: 620px;
+  max-height: 82vh;
+  border-radius: 20px 20px 0 0;
+  padding: 20px;
+  box-shadow: 0 -8px 28px rgba(0, 0, 0, 0.35);
+  display: flex;
+  flex-direction: column;
+  animation: slideUp 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes slideUp {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--color-outline-variant);
+  margin-bottom: 14px;
+}
+
+.modal-eyebrow {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: var(--color-gold-accent);
+  text-transform: uppercase;
+}
+
+.modal-title {
+  font-family: var(--font-serif-display);
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.modal-close-btn {
+  background: var(--color-surface-container);
+  border: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--color-on-surface);
+}
+
+.modal-body {
+  overflow-y: auto;
+  flex: 1;
+}
+
+/* Card de Nota com pré-visualização de texto ACF */
+.note-ref-card {
+  background: var(--color-surface-container-low);
+  border: 1px solid var(--color-outline-variant);
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin-bottom: 12px;
+}
+
+.note-ref-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.note-ref-badge-pt {
+  font-family: var(--font-serif-display);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-primary-light);
+}
+
+body.theme-dark .note-ref-badge-pt {
+  color: #79c595;
+}
+
+.note-ref-orig-hu {
+  font-size: 11px;
+  color: var(--color-on-surface-variant);
+  margin-left: 6px;
+}
+
+.note-jump-btn {
+  background: var(--color-primary);
+  color: #fff;
+  border: none;
+  padding: 5px 12px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.note-preview-text {
+  font-family: var(--font-serif-display);
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--color-on-surface);
+  border-top: 1px dashed var(--color-outline-variant);
+  padding-top: 6px;
+}
+
+/* ==========================================================================
+   TELA 3: CONCORDÂNCIA DE NOMES
+   ========================================================================== */
+.names-hero {
+  margin-bottom: 16px;
+}
+
+.names-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.name-entry-card {
+  background: var(--color-surface-container-low);
+  border: 1px solid var(--color-outline-variant);
+  border-radius: 8px;
+  padding: 12px 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.name-entry-card:hover {
+  background: var(--color-surface-container);
+}
+
+.name-entry-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.name-entry-title {
+  font-family: var(--font-serif-display);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-on-surface);
+}
+
+.name-entry-count {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--color-gold-accent);
+  background: rgba(184, 134, 11, 0.12);
+  padding: 3px 8px;
+  border-radius: 10px;
+}
+
+.name-details {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--color-outline-variant);
+}
+
+.name-ref-item {
+  display: inline-block;
+  background: var(--color-surface-container-high);
+  border: 1px solid var(--color-outline-variant);
+  padding: 4px 8px;
+  border-radius: 6px;
+  margin: 3px;
+  font-size: 12px;
+  cursor: pointer;
+  color: var(--color-on-surface);
+}
+
+.name-ref-item:hover {
+  background: var(--color-primary-container);
+  border-color: var(--color-primary-light);
+}
+
+/* ==========================================================================
+   TELA 4: BUSCA
+   ========================================================================== */
+.search-container {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.search-input-box {
+  display: flex;
+  gap: 8px;
+}
+
+.search-field {
+  flex: 1;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--color-outline-variant);
+  background: var(--color-surface-container);
+  color: var(--color-on-surface);
+  font-size: 15px;
+  outline: none;
+}
+
+.search-btn {
+  background: var(--color-primary);
+  color: #fff;
+  border: none;
+  padding: 0 18px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.search-results-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.search-result-card {
+  background: var(--color-surface-container-low);
+  border: 1px solid var(--color-outline-variant);
+  border-radius: 8px;
+  padding: 12px 14px;
+  cursor: pointer;
+}
+
+.search-result-card:hover {
+  background: var(--color-surface-container);
+}
+
+.search-result-ref {
+  font-family: var(--font-serif-display);
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--color-gold-accent);
+  margin-bottom: 4px;
+}
+
+.search-result-text {
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--color-on-surface);
+}
+
+/* ==========================================================================
+   TELA 5: SOBRE
+   ========================================================================== */
+.about-hero-seal {
+  width: 96px;
+  height: 96px;
+  border-radius: 20px;
+  margin: 0 auto 16px auto;
+  display: block;
+  box-shadow: 0 4px 20px rgba(10, 20, 14, 0.25);
+  border: 2px solid var(--color-gold-accent);
+}
+
+.about-section {
+  background: var(--color-surface-container-low);
+  border: 1px solid var(--color-outline-variant);
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 16px;
+}
+
+.about-section-title {
+  font-family: var(--font-serif-display);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-primary-light);
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+body.theme-dark .about-section-title {
+  color: #79c595;
+}
+
+.about-p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--color-on-surface);
+  margin-bottom: 12px;
+}
+
+.about-quote {
+  border-left: 3px solid var(--color-gold-accent);
+  padding-left: 12px;
+  margin: 12px 0;
+  font-style: italic;
+  font-family: var(--font-serif-display);
+  font-size: 15px;
+  color: var(--color-on-surface-variant);
+}
+
+/* Seletor de Capítulos */
+.chapters-picker-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(48px, 1fr));
+  gap: 8px;
+  padding: 10px 0;
+}
+
+.chapter-picker-btn {
+  background: var(--color-surface-container);
+  border: 1px solid var(--color-outline-variant);
+  border-radius: 8px;
+  height: 44px;
+  font-family: var(--font-serif-display);
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--color-on-surface);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.chapter-picker-btn.active {
+  background: var(--color-primary);
+  color: #fff;
+  border-color: var(--color-primary);
+}

@@ -1,0 +1,33 @@
+# Gradle & Android build outputs
+.gradle/
+build/
+app/build/
+dist/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Local configuration & SDK paths
+local.properties
+
+# Keystores, signing & secrets
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+.env
+.env.*
+google-services.json
+GoogleService-Info.plist
+
+# IDE & OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local docs / guides
+GUIA_CRIACAO_NOVO_APP_COMENTARIO_STRIPE.md
